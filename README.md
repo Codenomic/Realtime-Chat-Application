@@ -32,7 +32,7 @@ A professional, modern real-time chat application built with React, Node.js, Exp
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone <https://github.com/Codenomic/Realtime-Chat-Application>
    cd realtime-chat-app
    ```
 
@@ -95,7 +95,7 @@ If you prefer to run servers separately:
 
 2. **Create GitHub repository** and push:
    ```bash
-   git remote add origin <your-github-repo-url>
+   git remote add origin <https://github.com/Codenomic/Realtime-Chat-Application>
    git branch -M main
    git push -u origin main
    ```
